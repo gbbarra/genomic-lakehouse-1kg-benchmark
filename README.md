@@ -69,11 +69,27 @@ repository.
 ## Running the queries
 
 `suplementar/queries.md` gives each query as it ran, with placeholders for the paths. Running them needs the
-per-sample Parquet files and the joint files, which are built from the public data by
-`campanha_v3/scripts/preparar_v3.py` (joint files) and `campanha_v3/scripts/conv_full2.py` (Parquet), and
-DuckDB 1.5.3 and bcftools 1.22. `codigo/gerar_suplemento_consultas.py` and
+per-sample Parquet files and the joint files (see "Rebuilding the data files"), DuckDB 1.5.3, and
+bcftools 1.22. `codigo/gerar_suplemento_consultas.py` and
 `codigo/conferir_suplemento_consultas.py` regenerate and check that file inside the campaign
 environment.
+
+## Rebuilding the data files
+
+The per-sample VCF, joint, and Parquet files (about 47 GB) are not deposited: the DRAGEN reanalysis is
+distributed without a declared license, so derived files are not redistributed here. They are rebuilt
+from the public bucket in three steps:
+
+1. Per-sample exome VCFs. Download the hard-filtered VCF of each of the 3,202 samples from the bucket and
+   restrict it to the capture regions (BED file of the IDT xGen Exome Hyb Panel v2, 188,329 intervals).
+   This step was done before the campaign and has no script in this repository; the BED file is not
+   included.
+2. Joint files. `campanha_v3/scripts/preparar_v3.py` sets the stratified order of the samples (`ordem`),
+   the folders (`layout`), and the joint VCF.gz and BCF of each cohort size (`joints`).
+3. Parquet. `campanha_v3/scripts/conv_full2.py <sample.vcf.gz> <sample.parquet>` converts one sample,
+   keeping the 24 INFO and 24 FORMAT fields.
+
+The order of the samples at each cohort size is in `dados_v3_previa/superpop/` and `populations.tsv`.
 
 ## Data
 
