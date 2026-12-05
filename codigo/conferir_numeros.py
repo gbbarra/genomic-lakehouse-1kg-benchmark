@@ -39,7 +39,7 @@ c100 = comp["100"]
 c(f"AFR {c100['AFR']}, AMR {c100['AMR']}, EAS {c100['EAS']}, EUR {c100['EUR']}, and SAS {c100['SAS']} at 100 samples")
 # coverage
 cob = V["cobertura"]
-c(f"all {cob['celulas_duckdb']} DuckDB cells")
+c(f"All {cob['celulas_duckdb']} DuckDB cells")
 _rod = {1: "first round", 2: "first two rounds", 3: "three rounds"}[cob['reps_por_celula']]
 c(f"all {cob['celulas_bcftools']} bcftools cells of the {_rod}")
 assert cob["repeticoes_invalidas"] == 0
