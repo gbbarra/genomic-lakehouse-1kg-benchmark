@@ -81,7 +81,7 @@ distributed without a declared license, so derived files are not redistributed h
 from the public bucket in three steps:
 
 1. Per-sample exome VCFs. Download the hard-filtered VCF of each of the 3,202 samples from the bucket and
-   restrict it to the capture regions (BED file of the IDT xGen Exome Hyb Panel v2, 188,329 intervals).
+   restrict it to the capture regions (BED file of the IDT xGen Exome Hyb Panel v2 padded by 50 bp, 188,329 intervals).
    This step was done before the campaign and has no script in this repository; the BED file is not
    included.
 2. Joint files. `campanha_v3/scripts/preparar_v3.py` sets the stratified order of the samples (`ordem`),

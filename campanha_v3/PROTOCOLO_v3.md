@@ -821,4 +821,15 @@ Nenhuma medida nova. Mudanças só de apresentação e de texto:
 - **Primeira frase da Introdução (versão 57).** A afirmação sem fonte sobre teste de primeira linha
   foi ajustada ao que a diretriz do ACMG de 2021 sustenta (PMID 34211152, conferida no PubMed); o
   trecho de câncer hereditário saiu. As referências passaram a 37.
+- **Suplemento enxuto (versão 58).** A pedido do autor, o material suplementar da revista ficou só
+  com Métodos e Resultados suplementares e as Figuras S1 e S2. O texto das consultas (antes Arquivo
+  Suplementar S1, agora `suplementar/queries.md`, regenerado e conferido de novo, 23 de 23) e os
+  quatro arquivos de dados (antes Supplementary Data S1 a S4) passaram a ser citados como arquivos
+  do repositório, listados na declaração de dados. Os quatro arquivos ganharam versão em inglês
+  (`codigo/traduzir_arquivos.py`; os originais não mudaram). Repositório no commit `71dbb5d`.
+- **Arquivos grandes e margem do exoma (versão 59).** Os VCF, joint e Parquet não são depositados:
+  o registro da AWS traz a reanálise DRAGEN com licença "TBD". O README do repositório explica a
+  reconstrução e declara que o passo de baixar e recortar o exoma não tem script e que o arquivo de
+  regiões (`Chamada-IDT_Exome_v2-p50.bed`) não está incluído. O autor confirmou que esse arquivo tem
+  margem de 50 bases; os Métodos (2.1) passaram a dizer "padded by 50 bp".
 
