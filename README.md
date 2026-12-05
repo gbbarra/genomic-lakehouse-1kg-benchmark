@@ -82,8 +82,9 @@ from the public bucket in three steps:
 
 1. Per-sample exome VCFs. Download the hard-filtered VCF of each of the 3,202 samples from the bucket and
    restrict it to the capture regions (BED file of the IDT xGen Exome Hyb Panel v2 padded by 50 bp, 188,329 intervals).
-   This step was done before the campaign and has no script in this repository; the BED file is not
-   included.
+   This step was done before the campaign and has no script in this repository. The BED file is
+   `campanha_v3/regioes/Chamada-IDT_Exome_v2-p50.bed`; `panel_cancer.bed`, in the same folder, holds the
+   five regions of Q1, Q2, and Q11.
 2. Joint files. `campanha_v3/scripts/preparar_v3.py` sets the stratified order of the samples (`ordem`),
    the folders (`layout`), and the joint VCF.gz and BCF of each cohort size (`joints`).
 3. Parquet. `campanha_v3/scripts/conv_full2.py <sample.vcf.gz> <sample.parquet>` converts one sample,
