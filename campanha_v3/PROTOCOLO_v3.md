@@ -832,4 +832,11 @@ Nenhuma medida nova. Mudanças só de apresentação e de texto:
   reconstrução e declara que o passo de baixar e recortar o exoma não tem script e que o arquivo de
   regiões (`Chamada-IDT_Exome_v2-p50.bed`) não está incluído. O autor confirmou que esse arquivo tem
   margem de 50 bases; os Métodos (2.1) passaram a dizer "padded by 50 bp".
+- **Script de recorte do exoma (05/12/2026).** O script original (Mac, 24/05/2026) não foi achado. O
+  `campanha_v3/recortar_exoma.sh` do repositório foi reescrito a partir do comando gravado no cabeçalho
+  dos VCF (`bcftools view -R Chamada-IDT_Exome_v2-p50.bed -O z`). Teste na amostra HG00096: o arquivo
+  baixado do bucket bateu com o md5 publicado e os 49.379 registros recortados saíram idênticos aos
+  do arquivo da campanha (bcftools 1.22 aqui, 1.23.1 no original). O laço de download não foi
+  rodado de ponta a ponta: dentro do WSL o download falhou por erro de rede (SSL). Os dois arquivos
+  de regiões também foram para o repositório, por decisão do autor.
 
