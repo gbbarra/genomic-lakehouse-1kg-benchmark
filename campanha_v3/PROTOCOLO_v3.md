@@ -839,4 +839,8 @@ Nenhuma medida nova. Mudanças só de apresentação e de texto:
   do arquivo da campanha (bcftools 1.22 aqui, 1.23.1 no original). O laço de download não foi
   rodado de ponta a ponta: dentro do WSL o download falhou por erro de rede (SSL). Os dois arquivos
   de regiões também foram para o repositório, por decisão do autor.
+- **Duas frases corrigidas (versão 60).** Na Seção 3.1 saiu "In this preview", resto da campanha em
+  andamento. Na Seção 3.7, "All eleven were established population-specific alleles" (afirmação sem
+  fonte sobre os onze) virou "They included well-known population-specific alleles…", remetendo aos
+  Resultados Suplementares, onde estão as três referências. A versão em português acompanhou.
 
