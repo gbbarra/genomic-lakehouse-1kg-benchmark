@@ -1,0 +1,15 @@
+metrica,valor
+alelos_plp_2estrelas_carregados,2508
+plp_presentes_em_um_unico_grupo,2301
+pct_presentes_em_um_unico_grupo,91.7
+plp_com_af_de_grupo_acima_de_10x_o_resto,2361
+pct_acima_de_10x_o_resto,94.1
+plp_sem_frequencia_global_no_clinvar,969
+pct_sem_frequencia_global,38.6
+q1_fila_revisao,11
+q2_vus_acima_do_limiar,433
+q2_vus_que_so_aparecem_por_grupo,333
+q4_plp_total_autossomos,99757
+q4_plp_dentro_do_alvo,99202
+q4_pct_dentro_do_alvo,99.4
+segundos_total,81.1

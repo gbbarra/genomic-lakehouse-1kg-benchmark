@@ -1,0 +1,16 @@
+sp,n_amostras,classe,n_alelos
+AFR,893,SNV,775698
+AFR,893,delecao,43526
+AFR,893,insercao,38026
+AMR,490,SNV,480217
+AMR,490,delecao,27516
+AMR,490,insercao,25396
+EAS,585,SNV,479498
+EAS,585,delecao,27094
+EAS,585,insercao,24868
+EUR,633,SNV,460819
+EUR,633,delecao,26700
+EUR,633,insercao,24418
+SAS,601,SNV,527282
+SAS,601,delecao,29464
+SAS,601,insercao,26551

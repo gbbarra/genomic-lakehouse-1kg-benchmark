@@ -1,0 +1,3 @@
+campanha,N,query,backend,rep,tempo_s,result_count,valida,cpu_user_s,cpu_sys_s,cpu_pct,maxrss_kb,relogio_saltou
+v3_20261202,3202,Q9_sex_check_x,bcf,1,98.7570,1601,1,108.280,25.160,135.1,229608,False
+v3_20261202,3202,Q10_idr_baf,bcf,1,381.8026,734022,1,615.170,599.840,318.2,3643772,False

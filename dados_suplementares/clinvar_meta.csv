@@ -1,0 +1,2 @@
+arquivo,file_date,bytes,alelos_no_parquet
+vcf_GRCh38/clinvar.vcf.gz,2026-11-29,201641562,4620133

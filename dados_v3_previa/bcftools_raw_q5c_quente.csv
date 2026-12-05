@@ -1,0 +1,3 @@
+campanha,N,query,backend,rep,tempo_s,result_count,valida,cpu_user_s,cpu_sys_s,cpu_pct,maxrss_kb,relogio_saltou
+v3_20261202,3202,Q5_singletons,vcfgz,1,1130.7876,923592,1,1249.740,491.230,154.0,7160700,False
+v3_20261202,3202,Q5_singletons,bcf,1,778.0669,923592,1,857.260,525.320,177.7,4528380,False

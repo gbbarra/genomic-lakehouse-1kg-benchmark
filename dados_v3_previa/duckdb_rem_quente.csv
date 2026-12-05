@@ -1,0 +1,5 @@
+campanha,N,query,tempo_mediana_s,reps,cv_pct,amplitude_rel_pct,result_count
+v3_20261202,3202,Q1_brca1,0.4288,3,3.05,5.75,242
+v3_20261202,3202,Q2_panel,0.7257,3,0.73,1.44,1298
+v3_20261202,3202,Q3_hom_alt,2.9280,3,1.69,2.98,254693
+v3_20261202,3202,Q8_high_vaf,3.5998,3,0.50,0.87,283612

@@ -1,0 +1,25 @@
+gene,grupo,chrom,pos,ref,alt,titulo_clinvar,classificacao
+HBB,AFR,chr11,5227002,T,A,NM_000518.4(HBB):c.[20A>T;271G>A],Pathogenic
+HBB,AFR,chr11,5227002,T,A,NM_000518.4(HBB):c.[20A>T;428C>T],Pathogenic
+HBB,AFR,chr11,5227002,T,A,NM_000518.4(HBB):c.[20A>T;249G>Y],Pathogenic
+HBB,AFR,chr11,5227002,T,A,NM_000518.4(HBB):c.[20A>T;364G>A],Pathogenic
+HBB,AFR,chr11,5227002,T,A,NM_000518.4(HBB):c.[20A>T;70G>A],Pathogenic
+HBB,AFR,chr11,5227002,T,A,NM_000518.5(HBB):c.20A>T (p.Glu7Val),Pathogenic
+GJB2,EAS,chr13,20189473,C,T,NM_004004.6(GJB2):c.109G>A (p.Val37Ile),Pathogenic
+CFTR,AFR,chr7,117548628,GTT,G,NM_000492.4(CFTR):c.1210-13_1220del,Likely pathogenic
+CFTR,AFR,chr7,117548628,GTT,G,NM_000492.4(CFTR):c.1210-9_1210-6del,Pathogenic
+CFTR,AFR,chr7,117548628,GTT,G,NM_000492.4(CFTR):c.[1210-34TG[12];1210-9_1210-6del],Pathogenic
+CFTR,AFR,chr7,117548628,GTT,G,NM_000492.3(CFTR):c.1210-12T[5],Pathogenic/Likely pathogenic
+CFTR,AFR,chr7,117548628,GTT,G,NM_000492.3(CFTR):c.[350G>A;1210-12[5]],Pathogenic
+CYP21A2,AMR,chr6,32040110,G,T,NM_000500.7(CYP21A2):c.[844G>T;920_921insT;955C>T;1069C>T],Pathogenic
+CYP21A2,AMR,chr6,32040110,G,T,NM_000500.9(CYP21A2):c.844G>T (p.Val282Leu),Pathogenic/Likely pathogenic
+TTR,AFR,chr18,31598655,G,A,NM_000371.4(TTR):c.424G>A (p.Val142Ile),Pathogenic/Likely pathogenic
+GJB2,EUR,chr13,20189481,A,G,NM_004004.6(GJB2):c.[101T>C;550C>T],Pathogenic
+GJB2,EUR,chr13,20189481,A,G,NM_004004.6(GJB2):c.101T>C (p.Met34Thr),Pathogenic
+BCHE,EUR,chr3,165830741,T,C,NM_000055.2(BCHE):c.293A>G (p.Asp98Gly),Pathogenic/Likely pathogenic
+ABCA4,AFR,chr1,94001068,C,T,NM_000350.3(ABCA4):c.[3322C>T;6320G>A],Likely pathogenic
+ABCA4,AFR,chr1,94001068,C,T,NM_000350.3(ABCA4):c.6320G>A (p.Arg2107His),Pathogenic
+C6,AFR,chr5,41158762,TC,T,NM_000065.5(C6):c.1879_1881delinsAT (p.Asp627fs),Likely pathogenic
+C6,AFR,chr5,41158762,TC,T,NM_000065.5(C6):c.1879del (p.Asp627fs),Pathogenic
+CD36,EAS,chr7,80661109,AAC,A,NM_001001548.3(CD36):c.332_333del (p.Thr111fs),Pathogenic/Likely pathogenic
+HBB,AFR,chr11,5227003,C,T,NM_000518.4(HBB):c.19G>A (p.Glu7Lys),Pathogenic/Likely pathogenic
