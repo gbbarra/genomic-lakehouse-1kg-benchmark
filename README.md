@@ -32,6 +32,7 @@ genotype data, which are public (see "Data").
     the campaign code, with the awk and Python programs they call. `queries_check_N100.txt` is the output of
     running that text, as printed, on the 100-sample cohort: the 23 answers equal those recorded in the
     campaign.
+    `queries.docx` is the same text in Word format, written by `codigo/converter_docx.py`.
   - `pathogenic_alleles_above_1pct.csv`: the eleven alleles of Figure S2C, with ClinVar titles, frequencies,
     and homozygote counts.
   - `vus_above_1pct.csv`: the 433 variants of uncertain significance with FAF95 above 1% in some
