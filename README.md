@@ -27,19 +27,27 @@ genotype data, which are public (see "Data").
   - `ingestao.csv`, `ingestao_grande.csv`: incremental ingestion.
   - `qc_por_amostra.csv`: the four quality-control metrics of each sample.
   - `populations.tsv`, `superpop/`: population and superpopulation of each sample.
-- `dados_suplementares/`: files of the supplementary analyses. Supplementary Data S1 is
-  `lab_q1_fila_revisao.csv`, S2 is `lab_q2_vus.csv`, S3 is `pos_p4_regioes_indel_suspeitas.csv`, and S4 is
-  `varredura_threads.csv`.
-- `suplementar/Supplementary_File_S1_Queries.md`: the SQL statement and the bcftools command of each of the
-  eleven queries, extracted from the campaign code. `conferencia_S1_N100.txt` is the output of running that
-  text, as printed, on the 100-sample cohort: the 23 answers equal those recorded in the campaign.
+- `suplementar/`: the files cited in the article, in English.
+  - `queries.md`: the SQL statement and the bcftools command of each of the eleven queries, extracted from
+    the campaign code, with the awk and Python programs they call. `queries_check_N100.txt` is the output of
+    running that text, as printed, on the 100-sample cohort: the 23 answers equal those recorded in the
+    campaign.
+  - `pathogenic_alleles_above_1pct.csv`: the eleven alleles of Figure S2C, with ClinVar titles, frequencies,
+    and homozygote counts.
+  - `vus_above_1pct.csv`: the 433 variants of uncertain significance with FAF95 above 1% in some
+    superpopulation.
+  - `indel_unreliable_intervals.csv`: the 2,863 capture intervals listed as unreliable for indels.
+  - `thread_sweep.csv`: the thread sweep made before the measurements.
+- `dados_suplementares/`: result files of the supplementary analyses, copied unchanged from the campaign,
+  with Portuguese column names. The four CSV files of `suplementar/` are their English versions, written by
+  `codigo/traduzir_arquivos.py`; the scripts read the originals.
 - `codigo/`: scripts that produce the figures and the values quoted in the article.
 - `figures/`: the six figures and `valores.json`, the file from which every number of the article is taken.
 - `campanha_v3/`: the code that ran the campaign (`scripts/`, `tests/`), the launch scripts, and the study
   protocol with its amendments (`PROTOCOLO_v3.md`).
 
-Column names, folder names, code comments, and the protocol are in Portuguese. Supplementary File S1 and
-this file are in English.
+Folder names, code comments, the protocol, and the column names of the campaign files are in Portuguese.
+The files of `suplementar/` and this file are in English.
 
 ## Reproducing the figures and values
 
@@ -59,11 +67,11 @@ repository.
 
 ## Running the queries
 
-Supplementary File S1 gives each query as it ran, with placeholders for the paths. Running them needs the
+`suplementar/queries.md` gives each query as it ran, with placeholders for the paths. Running them needs the
 per-sample Parquet files and the joint files, which are built from the public data by
 `campanha_v3/scripts/preparar_v3.py` (joint files) and `campanha_v3/scripts/conv_full2.py` (Parquet), and
 DuckDB 1.5.3 and bcftools 1.22. `codigo/gerar_suplemento_consultas.py` and
-`codigo/conferir_suplemento_consultas.py` regenerate and check the supplement inside the campaign
+`codigo/conferir_suplemento_consultas.py` regenerate and check that file inside the campaign
 environment.
 
 ## Data

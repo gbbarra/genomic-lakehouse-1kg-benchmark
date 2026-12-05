@@ -1,11 +1,11 @@
-"""Checks Supplementary File S1 against the answers recorded in the campaign.
+"""Checks queries.md against the answers recorded in the campaign.
 
 Runs inside the campaign environment (WSL) and only reads it: takes the SQL statements, the bcftools
 commands and the two programs exactly as printed in the supplement, puts the real paths back for the
 smallest cohort (N = 100), runs them and compares each answer with the one recorded in the result
 files (equivalencia.csv, bcftools_raw.csv, bcftools_raw_q5c2.csv). Temporary files go to /tmp.
 
-Usage (from WSL):  bash ~/strobe_v3/gerar_s1.sh <this file> <Supplementary_File_S1_Queries.md>
+Usage (from WSL):  bash ~/strobe_v3/gerar_s1.sh <this file> <queries.md>
 """
 import csv
 import os
@@ -94,7 +94,7 @@ q5_orig = {r["result_count"] for r in csv.DictReader(open(DADOS / "bcftools_raw.
 assert len(q5_corr) == 1 and len(q5_orig) == 1, (q5_corr, q5_orig)
 
 # ------------------------------------------------------------------ run and compare
-print(f"Supplementary File S1 run as printed, N = {N}, joint VCF.gz")
+print(f"queries.md run as printed, N = {N}, joint VCF.gz")
 ok = total = 0
 for q, lingua, par, codigo in blocos:
     if q is None or lingua not in ("sql", "bash"):

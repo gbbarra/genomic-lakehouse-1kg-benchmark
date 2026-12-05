@@ -365,16 +365,16 @@ c(f"{_escolha(_vd)} threads for DuckDB ({_vd[16]:.1f} s against {_vd[1]:.1f} s w
 c(f"{_escolha(_vb)} threads for bcftools")
 c(f"(4 to 16 threads within {math.ceil(100 * max(_vb[k] / _vb[2] - 1 for k in (4, 8, 16)))}% of 2)")
 c(f"{_escolha(_vm)} threads for the merge used in ingestion, and {_escolha(_vc)} processes for Parquet conversion")
-c("S4: the thread sweep made before the measurements")
+c("`thread_sweep.csv`, with the thread sweep made before the measurements")
 
 # Supplementary File S1: its text, run as printed on the 100-sample cohort (conferir_suplemento_consultas.py)
 import re as _re
-_s1 = (RAIZ / "suplementar" / "conferencia_S1_N100.txt").read_text(encoding="utf-8").strip().splitlines()
+_s1 = (RAIZ / "suplementar" / "queries_check_N100.txt").read_text(encoding="utf-8").strip().splitlines()
 assert not any("DIFFERENT" in x for x in _s1)
 _m = _re.match(r"(\d+)/(\d+) answers equal", _s1[-1])
 assert _m and _m.group(1) == _m.group(2), _s1[-1]
 c(f"the {_m.group(2)} statements and commands returned the answers recorded in the campaign")
-assert (RAIZ / "suplementar" / "Supplementary_File_S1_Queries.md").exists()
+assert (RAIZ / "suplementar" / "queries.md").exists()
 
 falhas = [x for x in checks if x not in T]
 print(f"{len(checks) - len(falhas)}/{len(checks)} checks found in the manuscript")

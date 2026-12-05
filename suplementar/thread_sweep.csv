@@ -1,0 +1,28 @@
+campaign,tool,threads_or_processes,repetition,time_s,detail
+v3_20261202,duckdb,1,total,60.127,"sum of the medians of Q4, Q5, and Q7 at N = 1000"
+v3_20261202,duckdb,2,total,33.262,"sum of the medians of Q4, Q5, and Q7 at N = 1000"
+v3_20261202,duckdb,4,total,14.724,"sum of the medians of Q4, Q5, and Q7 at N = 1000"
+v3_20261202,duckdb,8,total,9.026,"sum of the medians of Q4, Q5, and Q7 at N = 1000"
+v3_20261202,duckdb,16,total,7.662,"sum of the medians of Q4, Q5, and Q7 at N = 1000"
+v3_20261202,bcftools,0,total,237.275,sum of the medians of Q4 and Q5 in the two formats at N = 500
+v3_20261202,bcftools,1,total,207.935,sum of the medians of Q4 and Q5 in the two formats at N = 500
+v3_20261202,bcftools,2,total,197.706,sum of the medians of Q4 and Q5 in the two formats at N = 500
+v3_20261202,bcftools,4,total,203.929,sum of the medians of Q4 and Q5 in the two formats at N = 500
+v3_20261202,bcftools,8,total,203.517,sum of the medians of Q4 and Q5 in the two formats at N = 500
+v3_20261202,bcftools,16,total,205.528,sum of the medians of Q4 and Q5 in the two formats at N = 500
+v3_20261202,merge,0,1,511.708,re-merge 337.2 + cascade 174.6
+v3_20261202,merge,2,1,435.306,re-merge 311.3 + cascade 124.0
+v3_20261202,merge,4,1,414.564,re-merge 289.1 + cascade 125.5
+v3_20261202,merge,8,1,440.681,re-merge 316.1 + cascade 124.6
+v3_20261202,merge,16,1,475.758,re-merge 352.0 + cascade 123.8
+v3_20261202,merge,0,2,531.693,re-merge 355.5 + cascade 176.2
+v3_20261202,merge,2,2,422.157,re-merge 297.5 + cascade 124.6
+v3_20261202,merge,4,2,507.736,re-merge 381.4 + cascade 126.3
+v3_20261202,merge,8,2,440.311,re-merge 315.4 + cascade 124.9
+v3_20261202,merge,16,2,459.904,re-merge 334.4 + cascade 125.5
+v3_20261202,conversion,4,1,15.295,25 VCFs
+v3_20261202,conversion,8,1,10.201,25 VCFs
+v3_20261202,conversion,16,1,6.993,25 VCFs
+v3_20261202,conversion,4,2,15.344,25 VCFs
+v3_20261202,conversion,8,2,10.084,25 VCFs
+v3_20261202,conversion,16,2,7.118,25 VCFs

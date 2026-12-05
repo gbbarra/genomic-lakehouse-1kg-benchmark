@@ -1,4 +1,4 @@
-"""Supplementary File S1: the text of the eleven queries, taken from the campaign code.
+"""queries.md: the text of the eleven queries, taken from the campaign code.
 
 Runs inside the campaign environment (WSL) and only reads it: imports scripts/pipeline_noite.py,
 renders the SQL and the bcftools command of each query at N = 3,202 and replaces the paths of the
@@ -156,7 +156,7 @@ ch, a, b = P.BRCA1
 
 L = []
 A = L.append
-A("# Supplementary File S1. Text of the eleven queries")
+A("# Text of the eleven queries")
 A("")
 A("This file gives, for each of the eleven queries of the benchmark, the SQL statement run by DuckDB on the "
   "per-sample Parquet files and the command run by bcftools on the joint file, as they were measured in the "

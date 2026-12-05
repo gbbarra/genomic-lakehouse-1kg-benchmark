@@ -806,4 +806,19 @@ Nenhuma medida nova. Mudanças só de apresentação e de texto:
   lembrete; a aprovação de cada coautor antes da submissão fica por conta dele.
 - **Financiamento (versão 51).** O autor declarou que o financiador não teve papel no estudo; a
   frase padrão da revista foi acrescentada. Nenhum nome ou número de projeto interno foi informado.
+- **Repositório (versão 52).** Criado pelo autor como privado em 05/12/2026:
+  `github.com/gbbarra/genomic-lakehouse-1kg-benchmark`, commit inicial `199ad61` (135 arquivos:
+  resultados, suplementos, scripts das figuras, figuras, código e protocolo da campanha, README em
+  inglês). De dentro da pasta, os scripts refizeram `valores.json` e as seis figuras idênticos aos
+  do artigo. Ficaram fora o manuscrito e dois scripts com caminho pessoal. Licença e citação em
+  aberto. Tornar público (ou dar acesso aos revisores) ao submeter.
+- **Declaração de IA (versão 53).** O autor confirmou que a única ferramenta foi o Claude (Anthropic),
+  pelo Claude Code.
+- **Agradecimentos e conflito de interesse (versões 54 e 55).** A pedido do autor, os agradecimentos
+  ficaram sem a lista de contribuições e ganharam dois nomes; ele confirmou que as pessoas citadas
+  concordam e que não há outro conflito além do vínculo com o Sabin. Não resta nenhum marcador
+  [AUTHOR TO CONFIRM] no texto.
+- **Primeira frase da Introdução (versão 57).** A afirmação sem fonte sobre teste de primeira linha
+  foi ajustada ao que a diretriz do ACMG de 2021 sustenta (PMID 34211152, conferida no PubMed); o
+  trecho de câncer hereditário saiu. As referências passaram a 37.
 
