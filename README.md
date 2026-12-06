@@ -1,7 +1,7 @@
 # Genomic lakehouse benchmark on the 1000 Genomes exomes
 
-Result files, scripts, and query text of the article "A Genomic Lakehouse for Querying and Updating Local
-Variant Databases of Clinical Laboratories".
+Result files, scripts, and query text of the article "A Genomic Lakehouse for Keeping a Clinical
+Laboratory's Exome Cohort Queryable and Up to Date".
 
 The study compared two ways of holding a cohort of exomes on one mini PC: one Parquet file per sample
 queried in SQL with DuckDB, and one joint VCF.gz or BCF file queried with bcftools. The cohort was the

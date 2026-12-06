@@ -844,3 +844,6 @@ Nenhuma medida nova. Mudanças só de apresentação e de texto:
   fonte sobre os onze) virou "They included well-known population-specific alleles…", remetendo aos
   Resultados Suplementares, onde estão as três referências. A versão em português acompanhou.
 
+
+- 05/12/2026 (versão 61): incluído o autor Daniel C. Cardoso depois de Amanda M. R. Lamas; CRediT: Conceptualization, Methodology, Validation, Investigation, Writing – review & editing (no inglês e no português).
+- 06/12/2026 (versão 63): título novo ("A Genomic Lakehouse for Keeping a Clinical Laboratory's Exome Cohort Queryable and Up to Date"); Introdução: a justificativa passou de "poucos laboratórios mantêm servidor" para infraestrutura de TI não feita para bioinformática e dependência de outros setores, com Kadri et al. 2022 (J Mol Diagn, PMID 35189355); Discussão: "no dedicated server, cluster, or database administration". 38 referências.
