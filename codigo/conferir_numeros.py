@@ -199,7 +199,7 @@ c(f"from {nv['AFR']['inf']:,.0f} to {nv['AFR']['sup']:,.0f} in AFR samples and f
   f"{min(nv[s]['inf'] for s in _out):,.0f} to {max(nv[s]['sup'] for s in _out):,.0f} in the other four")
 c(f"from {hh['AFR']['inf']:.2f} to {hh['AFR']['sup']:.2f} in AFR and from "
   f"{min(hh[s]['inf'] for s in _out):.2f} to {max(hh[s]['sup'] for s in _out):.2f} in the others")
-c(f"placed {nv['fora_conjunto_por_sp']['AFR']} AFR and {nv['fora_conjunto_por_sp']['AMR']} AMR samples outside")
+c(f"flagged {nv['fora_conjunto_por_sp']['AFR']} AFR and {nv['fora_conjunto_por_sp']['AMR']} AMR samples")
 c(f"and {hh['fora_conjunto_por_sp']['AFR']} AFR and {hh['fora_conjunto_por_sp']['AMR']} AMR samples for the")
 c(f"(pooled limits {M['titv']['todos']['inf']:.2f} to {M['titv']['todos']['sup']:.2f})")
 c(f"({M['idr_baf']['todos']['inf']:.3f} to {M['idr_baf']['todos']['sup']:.3f})")

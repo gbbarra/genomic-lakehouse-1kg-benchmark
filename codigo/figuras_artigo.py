@@ -858,6 +858,8 @@ painel_tempo_n(b)
 letra(b, "B", x=-0.72, y=1.03)
 c_ = fig.add_subplot(gsb[1])
 painel_k(c_)
+c_.legend([h[2], h[0], h[1]], ["DuckDB", "VCF.gz", "BCF"], frameon=False, fontsize=6.4, loc="upper right",
+          handlelength=1.4, borderaxespad=0.2)
 letra(c_, "C", x=-0.14, y=1.03)
 marcar(fig)
 fig.savefig(FIG / "Figure_2_Query_Performance.png")
@@ -919,8 +921,6 @@ for k_ in range(1, len(ORDEM)):
     ax.axhline(3 * k_ - 0.5, color="white", lw=2.2)
 if cq:
     ax.axvline(len(ESCALAS) - 0.5, color="white", lw=2.2)
-fig.text(0.5, 0.04, "Median time (s); DuckDB and cold bcftools n = 3, warm bcftools n = 1. "
-         "Color scale logarithmic, 0.01 to 10,000 s.", ha="center", fontsize=6.6, color=COR["cinza"])
 marcar(fig)
 fig.savefig(FIG / "Figure_S1_Query_Time_Values.png")
 plt.close(fig)
@@ -945,9 +945,7 @@ if QC:
     letra(eixos[0, 1], "B")
     letra(eixos[1, 0], "C")
     letra(eixos[1, 1], "D")
-    fig.text(0.5, 0.01, "Points: samples. Solid lines: 2.5th and 97.5th percentiles per superpopulation; "
-             "dashed: pooled cohort.", ha="center", fontsize=6.8, color=COR["cinza"])
-    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    fig.tight_layout()
     marcar(fig)
     fig.savefig(FIG / "Figure_4_Local_QC_Limits.png")
     plt.close(fig)

@@ -55,7 +55,7 @@ def main() -> None:
 
     fig = plt.figure(figsize=(7.4, 10.2))
     gs = fig.add_gridspec(3, 2, height_ratios=[0.95, 1.55, 0.9], hspace=0.46, wspace=0.42,
-                          top=0.945, bottom=0.115, left=0.12, right=0.9)
+                          top=0.945, bottom=0.06, left=0.12, right=0.9)
 
     # ---------------- A: in how many ancestry groups each P/LP allele is seen
     ax = fig.add_subplot(gs[0, 0])
@@ -123,7 +123,7 @@ def main() -> None:
     ax.set_xlim(6e-4, 0.42)
     ax.set_ylim(-1.1, len(q1) - 0.3)
     ax.set_xlabel("Allele frequency — filled: in its group;  open: global AF_EXAC;  bar: down to FAF95")
-    sub = "all eleven are established population-specific pathogenic alleles"
+    sub = "among them well-known population-specific alleles such as HbS, HbC, and TTR p.Val142Ile"
     ax.set_title("ClinVar P/LP alleles (2+ stars) with FAF95 above 1% in one ancestry group:\n" + sub,
                  fontsize=8, loc="left", pad=8, linespacing=1.6, x=-0.22)
     caixa_c = ax.get_position()   # abre margem à esquerda para os nomes das variantes
@@ -184,14 +184,6 @@ def main() -> None:
     ax.set_title("Grey: build once.  Blue: each question", fontsize=8, loc="left", pad=16)
     letra(ax, "E", x=-0.42, y=1.11)
 
-    fig.text(0.5, 0.012,
-             f"All values come from the {int(resumo['alelos_plp_2estrelas_carregados']):,} ClinVar P/LP "
-             "alleles (2+ stars) that the 3,202-sample cohort carries, autosomes only. The eleven "
-             "alleles in C are\nestablished pathogenic alleles that are common in the group shown, "
-             "so frequency alone does not reclassify a variant. The median "
-             f"{razao:.0f}-fold ratio in B is\nmeasured on the {len(firmes)} alleles seen at least "
-             f"{AC_MINIMO} times, which sit above the detection floor.",
-             ha="center", va="bottom", fontsize=6.5, color=COR["cinza"], linespacing=1.6)
     if a.marca:
         fig.text(0.5, 0.982, a.marca, ha="center", va="bottom", fontsize=8,
                  color="#B00020", weight="bold")
