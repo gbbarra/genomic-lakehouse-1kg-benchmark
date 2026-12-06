@@ -24,6 +24,9 @@ genotype data, which are public (see "Data").
   - `q5_diagnostico_N100.csv`, `q5_diagnostico_N3202.csv`: allele-by-allele comparison of the Q5 answers.
   - `*_rem_*.csv`: cells measured again because the host was loaded during the first measurement.
   - `equivalencia.csv`: answers of the two tools side by side.
+  - `concordancia_conjuntos/`: item-by-item comparison of the full answers at 1,000 and 3,202 samples
+    (allele sets of each allele query, per-sample values of Q6, Q9, and Q10), written by
+    `codigo/extra/concordancia_conjuntos.py`.
   - `tamanho.csv`: bytes of each representation, with and without index files.
   - `ingestao.csv`, `ingestao_grande.csv`: incremental ingestion.
   - `qc_por_amostra.csv`: the four quality-control metrics of each sample.
@@ -44,6 +47,7 @@ genotype data, which are public (see "Data").
   with Portuguese column names. The four CSV files of `suplementar/` are their English versions, written by
   `codigo/traduzir_arquivos.py`; the scripts read the originals.
 - `codigo/`: scripts that produce the figures and the values quoted in the article.
+  `codigo/extra/` holds the analyses run after the campaign, on the same files, without changing them.
 - `figures/`: the six figures and `valores.json`, the file from which every number of the article is taken.
 - `campanha_v3/`: the code that ran the campaign (`scripts/`, `tests/`), the launch scripts, and the study
   protocol with its amendments (`PROTOCOLO_v3.md`).

@@ -1,0 +1,74 @@
+N1000: norm BCF 135 s
+N1000: norm VCF.gz 146 s
+N1000 duckdb Q1_brca1: 0.7 s
+N1000 duckdb Q2_panel: 0.2 s
+N1000 duckdb Q3_hom_alt: 1.2 s
+N1000 duckdb Q4_carriers: 2.3 s
+N1000 duckdb Q5_singletons: 2.2 s
+N1000 duckdb Q7_pop_join: 3.1 s
+N1000 duckdb Q8_high_vaf: 1.4 s
+N1000 duckdb Q11_pop_freq: 0.2 s
+N1000 duckdb Q5b_um_portador: 6.5 s
+N1000 duckdb Q6_per_sample: 0.1 s
+N1000 duckdb Q9_sex_check_x: 0.1 s
+N1000 duckdb Q10_idr_baf: 1.1 s
+N1000 bcftools Q1_brca1: 0 s
+N1000 bcftools Q2_panel: 0 s
+N1000 bcftools Q3_hom_alt: 35 s
+N1000 bcftools Q4_carriers: 40 s
+N1000 bcftools Q5_singletons: 40 s
+N1000 bcftools Q8_high_vaf: 53 s
+N1000 bcftools Q7_pop_join: 227 s
+N1000 bcftools Q11_pop_freq: 1 s
+N1000 bcftools Q6_per_sample: 102 s
+N1000 bcftools Q9_sex_check_x: 17 s
+N1000 bcftools Q10_idr_baf: 54 s
+N1000 Q1_brca1: {'duckdb': 123, 'bcftools': 123, 'ambos': 123, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N1000 Q2_panel: {'duckdb': 729, 'bcftools': 729, 'ambos': 729, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N1000 Q3_hom_alt: {'duckdb': 192150, 'bcftools': 192150, 'ambos': 192150, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N1000 Q4_carriers: {'duckdb': 1149312, 'bcftools': 1149311, 'ambos': 1149311, 'so_duckdb': 1, 'so_bcftools': 0, 'concordancia_pct': 99.99991299142444}
+N1000 Q5_singletons: {'duckdb': 574534, 'bcftools': 574554, 'ambos': 574534, 'so_duckdb': 0, 'so_bcftools': 20, 'concordancia_pct': 99.99651903911555}
+N1000 Q7_pop_join: {'duckdb': 1865844, 'bcftools': 1865843, 'ambos': 1865843, 'so_duckdb': 1, 'so_bcftools': 0, 'concordancia_pct': 99.99994640495133}
+N1000 Q8_high_vaf: {'duckdb': 207795, 'bcftools': 207795, 'ambos': 207795, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N1000 Q11_pop_freq: {'duckdb': 1061, 'bcftools': 1061, 'ambos': 1061, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N1000 Q5b_um_portador: {'duckdb': 574554, 'bcftools': 574554, 'ambos': 574554, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N1000 Q6_per_sample: {'amostras_duckdb': 1000, 'amostras_bcftools': 1000, 'em_comum': 1000, 'iguais': 1000, 'diferentes': 0, 'dif_min': 0, 'dif_max': 0, 'dif_rel_max_pct': 0, 'total_duckdb': 52676414, 'total_bcftools': 52676414}
+N1000 Q9_sex_check_x: {'amostras_duckdb': 1000, 'amostras_bcftools': 1000, 'em_comum': 1000, 'so_duckdb': [], 'so_bcftools': [], 'valor_diferente': 0, 'classe_diferente': 0, 'abaixo_duckdb': 465, 'abaixo_bcftools': 465}
+N1000 Q10_idr_baf: {'amostras_duckdb': 1000, 'amostras_bcftools': 1000, 'em_comum': 1000, 'dif_abs_max': 8.856682768842994e-07, 'diferentes_a_0_001': 0}
+N3202: norm BCF 977 s
+N3202: norm VCF.gz 731 s
+N3202 duckdb Q1_brca1: 4.6 s
+N3202 duckdb Q2_panel: 0.9 s
+N3202 duckdb Q3_hom_alt: 3.6 s
+N3202 duckdb Q4_carriers: 6.8 s
+N3202 duckdb Q5_singletons: 7.0 s
+N3202 duckdb Q7_pop_join: 18.4 s
+N3202 duckdb Q8_high_vaf: 6.4 s
+N3202 duckdb Q11_pop_freq: 1.0 s
+N3202 duckdb Q5b_um_portador: 18.0 s
+N3202 duckdb Q6_per_sample: 0.5 s
+N3202 duckdb Q9_sex_check_x: 0.5 s
+N3202 duckdb Q10_idr_baf: 3.4 s
+N3202 bcftools Q1_brca1: 0 s
+N3202 bcftools Q2_panel: 1 s
+N3202 bcftools Q3_hom_alt: 221 s
+N3202 bcftools Q4_carriers: 206 s
+N3202 bcftools Q5_singletons: 201 s
+N3202 bcftools Q8_high_vaf: 266 s
+N3202 bcftools Q7_pop_join: 1151 s
+N3202 bcftools Q11_pop_freq: 2 s
+N3202 bcftools Q6_per_sample: 637 s
+N3202 bcftools Q9_sex_check_x: 95 s
+N3202 bcftools Q10_idr_baf: 218 s
+N3202 Q1_brca1: {'duckdb': 242, 'bcftools': 242, 'ambos': 242, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N3202 Q2_panel: {'duckdb': 1298, 'bcftools': 1298, 'ambos': 1298, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N3202 Q3_hom_alt: {'duckdb': 254693, 'bcftools': 254693, 'ambos': 254693, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N3202 Q4_carriers: {'duckdb': 2032639, 'bcftools': 2032638, 'ambos': 2032638, 'so_duckdb': 1, 'so_bcftools': 0, 'concordancia_pct': 99.99995080287252}
+N3202 Q5_singletons: {'duckdb': 923580, 'bcftools': 923592, 'ambos': 923580, 'so_duckdb': 0, 'so_bcftools': 12, 'concordancia_pct': 99.99870072499546}
+N3202 Q7_pop_join: {'duckdb': 3018066, 'bcftools': 3018065, 'ambos': 3018065, 'so_duckdb': 1, 'so_bcftools': 0, 'concordancia_pct': 99.99996686619842}
+N3202 Q8_high_vaf: {'duckdb': 283612, 'bcftools': 283611, 'ambos': 283611, 'so_duckdb': 1, 'so_bcftools': 0, 'concordancia_pct': 99.99964740561049}
+N3202 Q11_pop_freq: {'duckdb': 1764, 'bcftools': 1764, 'ambos': 1764, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N3202 Q5b_um_portador: {'duckdb': 923592, 'bcftools': 923592, 'ambos': 923592, 'so_duckdb': 0, 'so_bcftools': 0, 'concordancia_pct': 100.0}
+N3202 Q6_per_sample: {'amostras_duckdb': 3202, 'amostras_bcftools': 3202, 'em_comum': 3202, 'iguais': 3202, 'diferentes': 0, 'dif_min': 0, 'dif_max': 0, 'dif_rel_max_pct': 0, 'total_duckdb': 168647018, 'total_bcftools': 168647018}
+N3202 Q9_sex_check_x: {'amostras_duckdb': 3202, 'amostras_bcftools': 3202, 'em_comum': 3202, 'so_duckdb': [], 'so_bcftools': [], 'valor_diferente': 0, 'classe_diferente': 0, 'abaixo_duckdb': 1601, 'abaixo_bcftools': 1601}
+N3202 Q10_idr_baf: {'amostras_duckdb': 3202, 'amostras_bcftools': 3202, 'em_comum': 3202, 'dif_abs_max': 8.856682768842994e-07, 'diferentes_a_0_001': 0}

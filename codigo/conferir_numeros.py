@@ -370,6 +370,24 @@ _n_cmd = sum(1 for x in _s1 if " same " in x and "first command" not in x)  # co
 c(f"the {_n_cmd} statements and commands returned the answers recorded in the campaign")
 assert (RAIZ / "suplementar" / "queries.md").exists()
 
+# item-by-item concordance (codigo/extra/concordancia_conjuntos.py)
+_cj = json.loads((RAIZ / "dados_v3_previa" / "concordancia_conjuntos" / "N3202_resumo.json").read_text(encoding="utf-8"))
+for _q in ("Q1_brca1", "Q2_panel", "Q3_hom_alt", "Q11_pop_freq"):
+    assert _cj[_q]["so_duckdb"] == _cj[_q]["so_bcftools"] == 0, _q
+for _q in ("Q4_carriers", "Q7_pop_join", "Q8_high_vaf"):
+    assert _cj[_q]["so_bcftools"] == 0 and _cj[_q]["so_duckdb"] == 1, _q
+    assert _cj[_q]["ex_so_duckdb"][0].startswith("chr22	42128936	"), _q
+_c5 = _cj["Q5_singletons"]
+assert _c5["so_duckdb"] == 0 and _c5["ambos"] == _c5["duckdb"]
+c(f"the {_c5['duckdb']:,} singletons of DuckDB were all among the {_c5['bcftools']:,} of bcftools")
+_c6 = _cj["Q6_per_sample"]
+assert _c6["diferentes"] == 0 and _c6["iguais"] == 3202 == _c6["em_comum"]
+c(f"(Q6; {_c6['total_bcftools']:,} in total)")
+assert _cj["Q9_sex_check_x"]["valor_diferente"] == 0 and _cj["Q9_sex_check_x"]["em_comum"] == 3202
+_c10 = _cj["Q10_idr_baf"]
+assert _c10["diferentes_a_0_001"] == 0 and _c10["em_comum"] == 3202
+c(f"largest difference {round(_c10['dif_abs_max'] * 1e7):d} × 10⁻⁷")
+
 falhas = [x for x in checks if x not in T]
 print(f"{len(checks) - len(falhas)}/{len(checks)} checks found in the manuscript")
 for x in falhas:
