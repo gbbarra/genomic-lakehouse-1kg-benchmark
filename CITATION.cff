@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the article and this archived version."
+title: "Genomic lakehouse benchmark: Parquet and DuckDB against joint VCF/BCF files and bcftools on 3,202 exomes"
+type: software
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/gbbarra/genomic-lakehouse-1kg-benchmark"
+doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - exome sequencing
+  - Parquet
+  - DuckDB
+  - VCF
+  - bcftools
+  - clinical laboratory
+  - benchmark
+authors:
+  - given-names: "Pedro G."
+    family-names: "Mesquita"
+    affiliation: "Sabin Diagnóstico e Saúde"
+  - given-names: "Anderson C."
+    family-names: "dos Santos"
+    affiliation: "Sabin Diagnóstico e Saúde"
+  - given-names: "Amanda M. R."
+    family-names: "Lamas"
+    affiliation: "Sabin Diagnóstico e Saúde"
+  - given-names: "Daniel C."
+    family-names: "Cardoso"
+    affiliation: "Sabin Diagnóstico e Saúde"
+  - given-names: "Rafael H."
+    family-names: "Jácomo"
+    affiliation: "Sabin Diagnóstico e Saúde"
+  - given-names: "Lídia F. A."
+    family-names: "Nery"
+    affiliation: "Sabin Diagnóstico e Saúde"
+  - given-names: "Gustavo B."
+    family-names: "Barra"
+    affiliation: "Sabin Diagnóstico e Saúde"
+preferred-citation:
+  type: article
+  title: "A genomic lakehouse for querying and updating a clinical-scale exome cohort locally: benchmarking Parquet and DuckDB against joint VCF/BCF files and bcftools on 3,202 exomes"
+  journal: "Clinica Chimica Acta"
+  status: submitted
+  year: 2026
+  authors:
+    - given-names: "Pedro G."
+      family-names: "Mesquita"
+    - given-names: "Anderson C."
+      family-names: "dos Santos"
+    - given-names: "Amanda M. R."
+      family-names: "Lamas"
+    - given-names: "Daniel C."
+      family-names: "Cardoso"
+    - given-names: "Rafael H."
+      family-names: "Jácomo"
+    - given-names: "Lídia F. A."
+      family-names: "Nery"
+    - given-names: "Gustavo B."
+      family-names: "Barra"

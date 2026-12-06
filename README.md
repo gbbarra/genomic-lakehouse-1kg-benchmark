@@ -102,5 +102,6 @@ The order of the samples at each cohort size is in `dados_v3_previa/superpop/` a
 
 ## License and citation
 
-To be completed by the authors before the repository is made public: license of the code and of the result
-files, and how to cite the article.
+The code (`campanha_v3/`, `codigo/`) is under the MIT License (`LICENSE`); the result files, figures, and
+documentation are under CC BY 4.0 (`LICENSE-data.md`). An archived copy of this repository is in Zenodo
+(https://doi.org/10.5281/zenodo.XXXXXXX). To cite it, see `CITATION.cff`.
