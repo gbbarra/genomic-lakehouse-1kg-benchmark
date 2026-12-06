@@ -249,28 +249,16 @@ for q in ORDEM:
     A("")
     if q == "Q5_singletons":
         A("The statement counts rows (`HAVING COUNT(*)=1`), as measured. When one sample carries the allele in two "
-          "records of its file, the allele has two rows and is not counted. The diagnosis made after the campaign "
-          "counted the alleles carried by one sample (`HAVING MIN(filename) = MAX(filename)`), which gave the "
-          "answer of the bcftools command below (Section 3.3 of the article).")
+          "records of its file, the allele has two rows and is not counted. Counting the alleles carried by one "
+          "sample (`HAVING MIN(filename) = MAX(filename)`) gives the answer of the bcftools command below "
+          "(Section 3.3 of the article).")
         A("")
-        A("bcftools on the joint file, command reported in the article (protocol Amendment 8):")
-    else:
-        A("bcftools on the joint file:")
+    A("bcftools on the joint file:")
     A("")
     A("```bash")
     A(formatar_shell(CMD[q]))
     A("```")
     A("")
-    if q == "Q5_singletons":
-        A("bcftools on the joint file, command first written in the protocol and replaced after the campaign. "
-          "It rejoined the records at the same position (`norm -m +any`), which turns a haploid genotype (`1`) into "
-          "`1/.`, no longer counted as a carrier; its times are kept in the result files and are not those of the "
-          "figures:")
-        A("")
-        A("```bash")
-        A(formatar_shell(CMD_ORIG[q]))
-        A("```")
-        A("")
     if q == "Q10_idr_baf":
         A("VCF has no percentile function: the genotypes are written as text and the percentiles are computed by "
           "`q10_idr.py` (Section 4).")

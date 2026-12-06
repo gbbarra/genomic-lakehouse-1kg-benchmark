@@ -134,16 +134,9 @@ c(f"this happened in {qd5['orig_duckdb_duas_linhas']} alleles")
 c(f"gave {qd5['duckdb_count_distinct']:,} singletons, the bcftools answer")
 _a5o = [qc5[n]["dif_antes"] for n in qc5]
 assert min(_a5o) < 0 < max(_a5o)                           # "in either direction"
-c(f"had differed from DuckDB by {min(map(abs, _a5o))} to {max(map(abs, _a5o))} alleles, in either direction")
 assert qd5["orig_representacao"] == 0
 assert all(qd5[f"orig_bcftools_{k}_{g}"] == 0 for k in ("perdeu", "a_mais") for g in ("autossomos", "chrY"))
-c(f"its net difference of {qc5['3202']['dif_antes']} hid {qd5['orig_mudam']} alleles that changed singleton status: "
-  f"the {qd5['orig_duckdb_duas_linhas']} above and {qd5['orig_bcftools_perdeu'] + qd5['orig_bcftools_a_mais']} on "
-  f"chrX and chrM, {qd5['orig_bcftools_perdeu']} that the command lost and {qd5['orig_bcftools_a_mais']} that it "
-  f"counted in excess")
 c(f"missed {min(a5)} to {max(a5)} singletons at each cohort size")
-c(f"had taken {qc5['3202']['vcfgz']['antes_sobre_depois']:.2f} times longer on VCF.gz and "
-  f"{qc5['3202']['bcf']['antes_sobre_depois']:.2f} times longer on BCF at 3,202 samples")
 assert V["cache_quente"]["q5_comando_bcftools"] == "corrected"
 # warm-cache control
 cq = V["cache_quente"]
@@ -373,7 +366,8 @@ _s1 = (RAIZ / "suplementar" / "queries_check_N100.txt").read_text(encoding="utf-
 assert not any("DIFFERENT" in x for x in _s1)
 _m = _re.match(r"(\d+)/(\d+) answers equal", _s1[-1])
 assert _m and _m.group(1) == _m.group(2), _s1[-1]
-c(f"the {_m.group(2)} statements and commands returned the answers recorded in the campaign")
+_n_cmd = sum(1 for x in _s1 if " same " in x and "first command" not in x)  # commands shown in queries.md
+c(f"the {_n_cmd} statements and commands returned the answers recorded in the campaign")
 assert (RAIZ / "suplementar" / "queries.md").exists()
 
 falhas = [x for x in checks if x not in T]

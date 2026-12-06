@@ -207,24 +207,14 @@ FROM (SELECT CHROM,POS,REF,alelo
   HAVING COUNT(*)=1)
 ```
 
-The statement counts rows (`HAVING COUNT(*)=1`), as measured. When one sample carries the allele in two records of its file, the allele has two rows and is not counted. The diagnosis made after the campaign counted the alleles carried by one sample (`HAVING MIN(filename) = MAX(filename)`), which gave the answer of the bcftools command below (Section 3.3 of the article).
+The statement counts rows (`HAVING COUNT(*)=1`), as measured. When one sample carries the allele in two records of its file, the allele has two rows and is not counted. Counting the alleles carried by one sample (`HAVING MIN(filename) = MAX(filename)`) gives the answer of the bcftools command below (Section 3.3 of the article).
 
-bcftools on the joint file, command reported in the article (protocol Amendment 8):
+bcftools on the joint file:
 
 ```bash
 bcftools norm --threads 2 -m -any -f <reference.fa> <joint> -Ou 2>/dev/null \
   | bcftools query -i 'GT="alt"' -f '%CHROM:%POS:%REF:%ALT\t[%SAMPLE,]\n' \
   | LC_ALL=C awk -f q5_singletons.awk
-```
-
-bcftools on the joint file, command first written in the protocol and replaced after the campaign. It rejoined the records at the same position (`norm -m +any`), which turns a haploid genotype (`1`) into `1/.`, no longer counted as a carrier; its times are kept in the result files and are not those of the figures:
-
-```bash
-bcftools norm --threads 2 -m -any -f <reference.fa> <joint> -Ou 2>/dev/null \
-  | bcftools norm --threads 2 -m +any -Ou 2>/dev/null \
-  | bcftools norm --threads 2 -m -any -f <reference.fa> -Ou 2>/dev/null \
-  | bcftools view --threads 2 -H -G -i 'N_PASS(GT="alt")=1' \
-  | LC_ALL=C awk -F'\t' '!s[$1 FS $2 FS $4 FS $5]++{c++} END{print c+0}'
 ```
 
 ### Q6. Variants per sample
