@@ -370,6 +370,26 @@ _n_cmd = sum(1 for x in _s1 if " same " in x and "first command" not in x)  # co
 c(f"the {_n_cmd} statements and commands returned the answers recorded in the campaign")
 assert (RAIZ / "suplementar" / "queries.md").exists()
 
+# bcftools on joint files normalized beforehand (codigo/extra/medir_normalizado.py)
+import csv as _csv
+import sys as _sys
+_sys.path.insert(0, str(RAIZ / "codigo" / "extra"))
+from frases_normalizado import frases as _frases  # noqa: E402
+for _n in ("1000", "3202"):
+    _fz = _frases(_n)
+    assert len(_fz["reps"]) == 16 and all(r == 3 for r in _fz["reps"].values()), ("reps", _n, _fz["reps"])
+_fz = _frases("3202")
+for _k in ("f1", "f2", "f3", "f4"):
+    c(_fz[_k])
+_camp = {}
+for _arq in ("bcftools_raw.csv", "bcftools_raw_q5c2.csv"):
+    for _r in _csv.DictReader(open(RAIZ / "dados_v3_previa" / _arq)):
+        if _r["query"] == "Q5_singletons" and _arq == "bcftools_raw.csv":
+            continue
+        _camp[(_r["N"], _r["backend"], _r["query"])] = _r["result_count"]
+for _r in _csv.DictReader(open(RAIZ / "dados_v3_previa" / "normalizado" / "tempo_normalizado.csv")):
+    assert _r["rc"] == "0" and _r["resultado"] == _camp[(_r["N"], _r["backend"], _r["query"])], _r
+
 # item-by-item concordance (codigo/extra/concordancia_conjuntos.py)
 _cj = json.loads((RAIZ / "dados_v3_previa" / "concordancia_conjuntos" / "N3202_resumo.json").read_text(encoding="utf-8"))
 for _q in ("Q1_brca1", "Q2_panel", "Q3_hom_alt", "Q11_pop_freq"):

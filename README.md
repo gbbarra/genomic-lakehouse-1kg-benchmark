@@ -27,6 +27,8 @@ genotype data, which are public (see "Data").
   - `concordancia_conjuntos/`: item-by-item comparison of the full answers at 1,000 and 3,202 samples
     (allele sets of each allele query, per-sample values of Q6, Q9, and Q10), written by
     `codigo/extra/concordancia_conjuntos.py`.
+  - `normalizado/`: bcftools times on joint files normalized once beforehand (eight queries, 1,000 and
+    3,202 samples, three cold repetitions), written by `codigo/extra/medir_normalizado.py`.
   - `tamanho.csv`: bytes of each representation, with and without index files.
   - `ingestao.csv`, `ingestao_grande.csv`: incremental ingestion.
   - `qc_por_amostra.csv`: the four quality-control metrics of each sample.
