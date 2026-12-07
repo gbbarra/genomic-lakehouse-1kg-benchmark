@@ -5,7 +5,7 @@ type: software
 version: "1.0"
 license: MIT
 repository-code: "https://github.com/gbbarra/genomic-lakehouse-1kg-benchmark"
-doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.24910586"
 keywords:
   - exome sequencing
   - Parquet
