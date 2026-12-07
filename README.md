@@ -4,7 +4,7 @@ Result files, scripts, and query text of the article "A genomic lakehouse for qu
 clinical-scale exome cohort locally: benchmarking Parquet and DuckDB against joint VCF/BCF files and
 bcftools on 3,202 exomes".
 
-The preprint is in `preprint/manuscript_preprint.pdf` (submitted to medRxiv on 6 December 2026, CC BY 4.0).
+Preprint: submitted to medRxiv on 6 December 2026 (CC BY 4.0); the link will be added here once it is posted.
 
 The study compared two ways of holding a cohort of exomes on one mini PC: one Parquet file per sample
 queried in SQL with DuckDB, and one joint VCF.gz or BCF file queried with bcftools. The cohort was the
